@@ -1,13 +1,14 @@
 import 'package:material_ui/material_ui.dart';
-import 'pages/splash_page.dart';
-import 'pages/onboarding_page.dart';
-import 'pages/welcome_page.dart';
+
 import 'pages/login_page.dart';
-import 'pages/signup_page.dart';
+import 'pages/main_page.dart';
+import 'pages/onboarding_page.dart';
 import 'pages/profile_blood_type_page.dart';
 import 'pages/profile_details_page.dart';
-import 'pages/dashboard_page.dart';
-import 'widgets/app_colors.dart';
+import 'pages/signup_page.dart';
+import 'pages/splash_page.dart';
+import 'pages/welcome_page.dart';
+import 'theme/app_theme.dart';
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -17,14 +18,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'BloodLink',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        scaffoldBackgroundColor: AppColors.background,
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: AppColors.primary,
-          primary: AppColors.primary,
-          surface: AppColors.background,
-        ),
-      ),
+      theme: AppTheme.light,
       initialRoute: '/',
       routes: {
         '/': (context) => const SplashPage(),
@@ -34,7 +28,7 @@ class MyApp extends StatelessWidget {
         '/signup': (context) => const SignupPage(),
         '/profile-blood-type': (context) => const ProfileBloodTypePage(),
         '/profile-details': (context) => const ProfileDetailsPage(),
-        '/dashboard': (context) => const DashboardPage(),
+        '/dashboard': (context) => const MainPage(),
       },
     );
   }

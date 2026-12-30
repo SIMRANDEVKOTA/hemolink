@@ -16,6 +16,7 @@ class MyTextFormFieldWidget extends StatelessWidget {
     this.obscureText = false,
     this.readOnly = false,
     this.onTap,
+    this.maxLines = 1,
   });
 
   final TextEditingController controller;
@@ -28,6 +29,7 @@ class MyTextFormFieldWidget extends StatelessWidget {
   final bool obscureText;
   final bool readOnly;
   final VoidCallback? onTap;
+  final int maxLines;
 
   OutlineInputBorder _border(Color color) {
     return OutlineInputBorder(
@@ -57,6 +59,7 @@ class MyTextFormFieldWidget extends StatelessWidget {
           obscureText: obscureText,
           readOnly: readOnly,
           onTap: onTap,
+          maxLines: maxLines,
           style: const TextStyle(fontSize: 15, color: AppColors.text),
           decoration: InputDecoration(
             hintText: hintText,
