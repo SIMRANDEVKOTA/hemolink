@@ -14,6 +14,7 @@ class SplashPage extends StatefulWidget {
 class _SplashPageState extends State<SplashPage> {
   Timer? _timer;
 
+
   @override
   void initState() {
     super.initState();
